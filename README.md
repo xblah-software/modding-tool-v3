@@ -1,9 +1,9 @@
 # XBLAH's Modding Tool
 
 <!-- release-manager:download -->
-[![Download XBLAH's Modding Tool 3.0.25](https://img.shields.io/badge/Download-v3.0.25-005FB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xblah-software/modding-tool-v3/releases/download/v3.0.25/XBLAHsModdingTool-win-Setup.exe)
+[![Download XBLAH's Modding Tool 3.1.0](https://img.shields.io/badge/Download-v3.1.0-005FB8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xblah-software/modding-tool-v3/releases/download/v3.1.0/XBLAHsModdingTool-win-Setup.exe)
 
-[XBLAHsModdingTool-win-Setup.exe](https://github.com/xblah-software/modding-tool-v3/releases/download/v3.0.25/XBLAHsModdingTool-win-Setup.exe) · Windows installer, version 3.0.25
+[XBLAHsModdingTool-win-Setup.exe](https://github.com/xblah-software/modding-tool-v3/releases/download/v3.1.0/XBLAHsModdingTool-win-Setup.exe) · Windows installer, version 3.1.0
 <!-- /release-manager:download -->
 
 <!-- release-manager:about -->
